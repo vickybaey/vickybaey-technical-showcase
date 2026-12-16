@@ -1,71 +1,73 @@
-# vickybaey-technical-showcase
-AI-assisted e-commerce architecture, systems integration and workflow automation.
+## Technical Implementation Evidence
 
-# Vicky Baey — Business & Technology Case Study
+### 1. Live E-Commerce Platform
 
-An independently built, AI-assisted digital commerce ecosystem supporting a European direct-to-consumer business.
+Custom headless storefront integrating product management,
+international commerce, multilingual content and customer
+experience. Developed using AI-assisted workflows.
 
-## Overview
-
-As co-founder of Vicky Baey, I designed and implemented the digital and operational infrastructure required to launch an international consumer business with limited development resources.
-
-- 4 supported languages
-- 19 European markets open for commerce
-- Live commercial platform
-- Independent Git-based CMS
-- Automated publishing and deployment workflows
-
-## Technology Stack
-
-| Component | Technology |
-|---|---|
-| Frontend | React, TypeScript, Vite |
-| Commerce | Shopify |
-| AI-assisted development | Lovable, ChatGPT, Claude |
-| Version control | GitHub |
-| Hosting and deployment | Cloudflare Pages |
-| Content management | Pages CMS |
-| Email automation | Brevo |
-| Fulfilment | Sendcloud |
-| Analytics | GA4, GTM, Search Console |
-
-## Selected Case Studies
-
-### 1. Headless E-commerce Architecture
-
-Designed and implemented a custom multilingual storefront, integrating commerce, content, analytics and operational applications.
+![Live storefront](storefront.png)
 
 ### 2. Independent Content Management System
 
-Implemented a Git-based CMS to separate routine editorial operations from application development.
+Implemented a Git-based editorial infrastructure using
+Pages CMS, enabling independent multilingual content
+management without development intervention for routine
+editorial updates.
 
-The workflow enables content editing, version control, automated builds and publication without recurring AI-assisted development intervention.
+The CMS includes structured content fields, language-specific
+SEO metadata, media management and editorial guidance.
 
-### 3. Operational Automation
+![Pages CMS interface](pages-cms.png)
 
-Integrated email workflows, multilingual publishing, customer lifecycle processes and analytics infrastructure to reduce manual intervention.
+### 3. Version Control and CMS Migration
 
-### 4. Security and Reliability
+GitHub commit history documenting the migration from
+application-dependent editorial publishing to an independent
+CMS, followed by routine publishing through Pages CMS.
 
-Managed technical troubleshooting, production release validation, API credential rotation, consent management and third-party integrations.
+Development is AI-assisted, with human oversight of
+requirements, testing and production releases.
 
-## My Contribution
+![GitHub commit history](github-commits.png)
 
-- Business requirements and technical specifications
-- Technology selection and integration
-- AI-assisted implementation
-- Workflow design and automation
-- Testing, debugging and quality assurance
-- Production deployment and operational maintenance
+### 4. Automated Deployment Infrastructure
 
-## Development Approach
+GitHub-integrated Cloudflare Pages infrastructure supporting
+automated builds and production deployments.
 
-This project was delivered through AI-assisted development rather than conventional independent software engineering. My focus was on translating business requirements into functional technical solutions, validating implementations and managing operational reliability.
+As of December 2026, the environment records over 400
+deployment entries, reflecting ongoing development,
+maintenance and iteration.
 
-## Live Project
+![Cloudflare deployment history](cloudfare-deployments.png)
 
-Website: https://vickybaey.com
+### 5. AI-Assisted Development and Release Governance
 
-## Confidentiality
+During the CMS migration, I identified a potential
+production deployment risk arising from the integration
+between Lovable, GitHub and Cloudflare Pages.
 
-Production source code, credentials, customer information and proprietary commercial materials are excluded from this public showcase.
+Since changes synchronised to the main branch could
+automatically trigger a live deployment, I defined
+a controlled release approach involving:
+
+- Isolated development branches
+- GitHub pull requests
+- Regression testing and technical documentation
+- Preview deployment validation
+- Explicit approval before production changes
+- Verification that unpublished content is excluded
+  from production builds
+
+#### Production Risk Identification
+
+![Deployment risk analysis](ai-debugging-3.png)
+
+#### Technical Investigation
+
+![Branch and deployment investigation](ai-debugging-2.png)
+
+#### Release Requirements
+
+![Release governance requirements](ai-debugging-1.png)
